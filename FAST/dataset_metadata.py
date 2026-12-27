@@ -14,7 +14,7 @@ CHANNEL_ZONES = {"All": CHANNEL_NAMES}
 DATASET_BASIC_TASKS = {
     "CS_BCIC_Track3": DatasetInfo("CS_04_BCIC_Track3", ["CS/Hello", "CS/Help-me", "CS/Stop", "CS/Thank-you", "CS/Yes"]),
     "MI_Default": DatasetInfo("MI_Default", ["MI/Left", "MI/Right"]),
-    "EMO_DEAP": DatasetInfo("EMO_01_DEAP", ["EMO/Neutral", "EMO/Sad", "EMO/Fear", "EMO/Happy"]),
+    "EMO_DEAP": DatasetInfo("EMO_01_DEAP", ["EMO/Low-Valence", "EMO/High-Valence"]),
     "EMO_SEED_V": DatasetInfo("EMO_03_SEED_V", ["EMO/Disgust", "EMO/Fear", "EMO/Sad", "EMO/Neutral", "EMO/Happy"]),
     "EMO_SEED_IV": DatasetInfo("EMO_02_SEED_IV", ["EMO/Neutral", "EMO/Sad", "EMO/Fear", "EMO/Happy"]),
     "EMO_SEED": DatasetInfo("EMO_04_SEED", ["EMO/Neg", "EMO/Pos"]),

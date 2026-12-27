@@ -1,0 +1,11 @@
+numpy
+scipy
+mne>=1.7,<2
+h5py
+mat73
+pandas
+openpyxl
+pyEDFlib
+einops
+tqdm
+scikit-learn

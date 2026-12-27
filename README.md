@@ -41,8 +41,19 @@ huggingface-cli download wythedee/ECHO \
   --local-dir .
 ```
 
+## EEG preprocessing
+
+See the [preprocessing guide](PREPROCESSING.md) for all 29 configurations, required source files, channel mapping and synthetic checks. Obtain recordings separately. From the repository root, run
+
+```bash
+python -m pip install -r requirements_preprocessing.txt
+python FAST/preprocess.py --list
+python FAST/preprocess.py MI_04_BCI_IV_2a --raw-root ./raw --output-root ./prepared
+```
+
 ## Data Format
-This public release uses standardized HDF5 files as the dataset interface. The conversion from source recordings to this format is intentionally not included. To run the framework, prepare one `.h5` file per dataset with the following layout:
+
+Set the dataset root to the output directory. Each dataset uses one HDF5 file.
 
 ```
 {DATASET_ROOT}/{TASK_PREFIX}/{DATASET_NAME}.h5
